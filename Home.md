@@ -5,6 +5,8 @@
 # Blogger logo
 image::https://media-exp1.licdn.com/dms/image/C560BAQHnWMq8Qm-Fzw/company-logo_200_200/0/1549493104145?e=2159024400&v=beta&t=w1iklMKTNcdYsAG_EJJPKeqjbchHlCVlLH19eVsOLCg[blogger Logo]
 
+***
+
 . Domain name	https://www.blogger.com/[https://www.blogger.com/]
 . Full URL	www.blogger.com
 . Subdomain       www.blogspot.com
